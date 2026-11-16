@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SHERWALI — thoughtful seasonal cooking, beautiful ingredients and memorable evenings. Reserve your table.">
+<meta name="theme-color" content="#171714">
+<title>SHERWALI — A Taste Worth Remembering</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#191916;--cream:#f4f0e8;--paper:#ebe5da;--accent:#a52632;--muted:#77746c;--line:rgba(25,25,22,.17);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}img{display:block;max-width:100%;object-fit:cover}.eyebrow{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}.serif{font-family:var(--serif);font-weight:400}.section{padding:110px max(6vw,24px)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.section-head h2{font:400 clamp(2.6rem,5vw,5rem)/1.02 var(--serif);margin:12px 0 0;letter-spacing:-.04em}.section-head p{max-width:340px;color:var(--muted);font-size:.9rem;line-height:1.8;margin:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;padding:16px 22px;border:1px solid var(--accent);background:var(--accent);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;transition:.25s;cursor:pointer}.btn:hover{background:transparent;color:var(--accent)}.btn-outline{background:transparent;color:var(--cream);border-color:rgba(244,240,232,.55)}.btn-outline:hover{background:var(--cream);color:var(--ink)}.arrow{font-size:1rem;transition:transform .25s}.btn:hover .arrow{transform:translateX(4px)}
+/* navigation */.nav{height:86px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:var(--cream);position:absolute;z-index:20;top:0;left:0;width:100%;border-bottom:1px solid rgba(255,255,255,.13)}.brand{font:500 1.65rem var(--serif);letter-spacing:.16em}.brand small{display:block;font:500 .48rem var(--sans);letter-spacing:.38em;color:var(--accent);text-align:center;margin-top:3px}.nav-links{display:flex;gap:32px;align-items:center}.nav-links a{font-size:.68rem;text-transform:uppercase;letter-spacing:.13em;color:#d5d0c6;transition:color .2s}.nav-links a:hover{color:var(--accent)}.nav .btn{padding:13px 17px;font-size:.62rem}.menu-toggle{display:none;background:none;border:0;color:white;font-size:1.6rem}
+/* hero */.hero{min-height:790px;height:100svh;max-height:1000px;position:relative;display:flex;align-items:center;background:#201e19;color:var(--cream);overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,15,13,.82) 0%,rgba(15,15,13,.47) 49%,rgba(15,15,13,.1) 100%),linear-gradient(0deg,rgba(15,15,13,.4),transparent 45%),url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=88") center/cover;transform:scale(1.025);animation:heroZoom 1.4s ease-out forwards}.hero-content{position:relative;z-index:1;padding:130px 10vw 80px;max-width:920px;animation:rise .9s .15s both}.hero .eyebrow{color:#d98287}.hero h1{font:400 clamp(4rem,8.5vw,8.4rem)/.98 var(--serif);letter-spacing:-.055em;margin:25px 0 24px;max-width:850px}.hero h1 em{color:#e0a0a2;font-weight:400}.hero-copy{font-size:.95rem;line-height:1.9;color:#ded9d0;max-width:430px;margin:0 0 34px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.hero-note{position:absolute;right:6vw;bottom:48px;z-index:1;writing-mode:vertical-rl;color:#d8d0c2;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase}.hero-index{position:absolute;bottom:50px;left:6vw;color:#d8d0c2;font-size:.65rem;letter-spacing:.18em}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}@keyframes heroZoom{to{transform:scale(1)}}
+/* intro */.intro{display:grid;grid-template-columns:1fr 1fr;gap:9vw;align-items:center;background:var(--paper)}.intro-image{position:relative;padding:0 8% 8% 0}.intro-image img{height:570px;width:100%}.intro-image:after{content:"";position:absolute;right:0;bottom:0;width:58%;height:55%;border:1px solid var(--accent);z-index:0}.intro-image img{position:relative;z-index:1}.intro-copy h2{font:400 clamp(2.8rem,5vw,5rem)/1.08 var(--serif);letter-spacing:-.04em;margin:18px 0 25px}.intro-copy h2 em{color:var(--accent)}.intro-copy p{color:var(--muted);font-size:.9rem;line-height:1.95;max-width:470px}.signature{margin-top:35px;font:italic 1.8rem var(--serif);color:var(--accent)}
+/* menu */.menu-section{background:var(--cream)}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:-14px 0 35px}.filter{border:1px solid var(--line);background:transparent;padding:10px 17px;color:var(--muted);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:.2s}.filter.active,.filter:hover{background:var(--ink);border-color:var(--ink);color:var(--cream)}.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 22px}.dish{border-bottom:1px solid var(--line);padding-bottom:22px;animation:rise .45s both}.dish[hidden]{display:none}.dish-img{height:260px;overflow:hidden;margin-bottom:19px;background:#ddd}.dish-img img{width:100%;height:100%;transition:transform .7s}.dish:hover .dish-img img{transform:scale(1.055)}.dish-top{display:flex;justify-content:space-between;gap:15px;align-items:baseline}.dish h3{font:400 1.55rem var(--serif);margin:0}.price{font:400 1.1rem var(--serif);color:var(--accent);white-space:nowrap}.dish p{font-size:.78rem;line-height:1.7;color:var(--muted);margin:9px 0 0;max-width:380px}
+/* chef feature */.chef{display:grid;grid-template-columns:1.05fr .95fr;background:var(--ink);color:var(--cream);min-height:650px}.chef-photo{min-height:600px;position:relative}.chef-photo img{height:100%;width:100%;position:absolute;inset:0}.chef-copy{padding:100px 9vw 90px 8vw;align-self:center}.chef-copy h2{font:400 clamp(3rem,5vw,5.5rem)/1.03 var(--serif);letter-spacing:-.04em;margin:20px 0 25px}.chef-copy h2 em{color:#d16b74}.chef-copy p{color:#bdb8ad;line-height:1.9;font-size:.9rem;max-width:420px;margin-bottom:32px}.chef .eyebrow{color:#d16b74}
+/* experience */.experience{background:#eadcda}.experience-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.experience-item{padding:32px 32px 20px 0;border-right:1px solid var(--line);margin-right:32px}.experience-item:last-child{border:0;margin:0}.experience-item .num{font:400 2.5rem var(--serif);color:var(--accent)}.experience-item h3{font:400 1.55rem var(--serif);margin:20px 0 10px}.experience-item p{color:var(--muted);font-size:.8rem;line-height:1.8;max-width:300px}
+/* gallery */.gallery{background:var(--cream)}.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr 1fr;grid-template-rows:250px 250px;gap:14px}.gallery-grid figure{margin:0;overflow:hidden;position:relative;background:#ddd}.gallery-grid figure:first-child{grid-row:span 2}.gallery-grid figure:nth-child(4){grid-column:2/4}.gallery-grid img{width:100%;height:100%;transition:transform .65s}.gallery-grid figure:hover img{transform:scale(1.05)}.gallery-grid figcaption{position:absolute;bottom:0;left:0;right:0;padding:30px 18px 15px;color:white;font:italic 1.2rem var(--serif);background:linear-gradient(transparent,rgba(0,0,0,.55));opacity:0;transition:.3s}.gallery-grid figure:hover figcaption{opacity:1}
+/* reviews */.reviews{background:var(--paper);text-align:center}.reviews blockquote{font:400 clamp(1.8rem,3.7vw,3.5rem)/1.25 var(--serif);max-width:900px;margin:30px auto}.stars{color:var(--accent);letter-spacing:.25em}.reviewer{font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);margin-top:25px}
+/* reservation */.reserve{background:var(--ink);color:var(--cream);display:grid;grid-template-columns:.8fr 1.2fr;gap:9vw}.reserve-copy h2{font:400 clamp(3rem,5vw,5.3rem)/1.05 var(--serif);letter-spacing:-.04em;margin:18px 0 24px}.reserve-copy p{color:#bdb8ad;line-height:1.9;font-size:.88rem;max-width:360px}.reserve-details{margin-top:42px;color:#d4cfc5;font-size:.78rem;line-height:2}.reserve-form{display:grid;grid-template-columns:1fr 1fr;gap:24px 18px;align-content:center}.field{display:flex;flex-direction:column;gap:10px}.field.full{grid-column:1/-1}.field label{font-size:.63rem;letter-spacing:.15em;text-transform:uppercase;color:#c9bda8}.field input,.field select,.field textarea{background:transparent;border:0;border-bottom:1px solid rgba(244,240,232,.32);border-radius:0;padding:11px 0;color:var(--cream);outline:none;width:100%;font-size:.85rem}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}.field select option{color:var(--ink)}.field textarea{resize:vertical;min-height:70px}.reserve-form .btn{grid-column:1/-1;justify-self:start;margin-top:8px}.form-message{grid-column:1/-1;color:#e2a0a4;font-size:.8rem;min-height:18px}
+/* contact/footer */.contact{display:grid;grid-template-columns:1fr 1fr;gap:8vw;background:var(--paper)}.contact h2{font:400 clamp(2.8rem,5vw,4.8rem)/1.05 var(--serif);margin:16px 0 25px}.contact-list{display:grid;grid-template-columns:1fr 1fr;gap:28px 20px}.contact-list h4{font-size:.64rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}.contact-list p,.contact-list a{font-size:.83rem;line-height:1.8;color:var(--muted);margin:0}.map{min-height:400px;filter:grayscale(1) sepia(.18)}.map iframe{width:100%;height:100%;min-height:400px;border:0}
+.footer{background:#11110f;color:var(--cream);padding:55px 6vw 25px}.footer-top{display:flex;justify-content:space-between;gap:40px;align-items:start;padding-bottom:45px;border-bottom:1px solid rgba(255,255,255,.17)}.footer .brand{font-size:2rem}.footer p{color:#99958c;font-size:.78rem;line-height:1.8;max-width:270px}.footer-links{display:flex;gap:25px;flex-wrap:wrap}.footer-links a,.social a{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#c8c2b7}.footer-links a:hover,.social a:hover{color:var(--accent)}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px;color:#77736b;font-size:.65rem;letter-spacing:.08em}.social{display:flex;gap:18px}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.nav{padding:0 5vw}.nav-links{gap:17px}.nav-links a{font-size:.6rem}.section{padding:85px 6vw}.intro{gap:5vw}.intro-image img{height:470px}.dishes{grid-template-columns:repeat(2,1fr)}.chef-copy{padding:75px 6vw}.reserve{gap:5vw}.gallery-grid{grid-template-rows:210px 210px}}
+@media(max-width:680px){.nav{height:72px}.menu-toggle{display:block;z-index:3}.nav .nav-cta{display:none}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#191916;padding:25px 6vw 30px;flex-direction:column;align-items:flex-start;border-top:1px solid rgba(255,255,255,.12)}.nav-links.open{display:flex}.nav-links a{font-size:.75rem}.hero{min-height:740px;height:92svh}.hero-content{padding:120px 7vw 80px}.hero h1{font-size:clamp(3.8rem,16vw,6rem)}.hero-note{right:4vw;bottom:30px}.hero-index{left:7vw;bottom:32px}.section{padding:75px 7vw}.section-head{display:block;margin-bottom:35px}.section-head p{margin-top:18px}.intro,.chef,.reserve,.contact{grid-template-columns:1fr}.intro{gap:45px}.intro-image{padding:0 7% 7% 0}.intro-image img{height:420px}.intro-copy{padding-bottom:10px}.dishes{grid-template-columns:1fr;gap:28px}.dish-img{height:290px}.chef-photo{min-height:420px}.chef-copy{padding:70px 7vw}.experience-grid{grid-template-columns:1fr}.experience-item{border-right:0;border-bottom:1px solid var(--line);margin:0;padding:25px 0}.experience-item:last-child{padding-bottom:0}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 180px}.gallery-grid figure:first-child{grid-row:span 2}.gallery-grid figure:nth-child(4){grid-column:1/-1}.reviews blockquote{font-size:2rem}.reserve{gap:40px}.reserve-form{grid-template-columns:1fr}.field.full{grid-column:auto}.reserve-form .btn,.form-message{grid-column:auto}.contact-list{gap:25px 12px}.map,.map iframe{min-height:320px}.footer-top{flex-direction:column}.footer-bottom{flex-direction:column}.social{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#home" aria-label="SHERWALI home">SHERWALI<small>THE ART OF DINING</small></a>
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn nav-cta" href="#reservation">Reserve a Table <span class="arrow">↗</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Seasonal ingredients · Thoughtfully prepared</div>
+    <h1>A taste<br>worth <em>remembering.</em></h1>
+    <p class="hero-copy">An intimate table, honest ingredients and a little room for wonder. Discover a dining experience made to be savoured.</p>
+    <div class="hero-actions"><a class="btn" href="#menu">Explore our menu <span class="arrow">↗</span></a><a class="btn btn-outline" href="#reservation">Book a table <span class="arrow">↗</span></a></div>
+  </div>
+  <div class="hero-index">01 / 04 &nbsp; — &nbsp; SHERWALI, EST. 2014</div><div class="hero-note">Good food. Good company. Always.</div>
+</section>
+
+<section class="section intro" id="about">
+  <div class="intro-image reveal"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Warmly lit restaurant dining room"></div>
+  <div class="intro-copy reveal"><div class="eyebrow">A little about us</div><h2>Rooted in nature.<br><em>Made with feeling.</em></h2><p>At SHERWALI, we believe the best meals begin long before they reach the table. They begin with a farmer who cares, an ingredient at its peak, and a kitchen that respects both.</p><p>Our menu follows the seasons, bringing familiar flavours into thoughtful, unexpected harmony. Nothing overworked. Nothing ordinary.</p><div class="signature">Come as you are.</div></div>
+</section>
+
+<section class="section menu-section" id="menu">
+  <div class="section-head reveal"><div><div class="eyebrow">From our kitchen</div><h2>A menu with <em class="serif" style="color:var(--accent)">intention.</em></h2></div><p>Seasonal plates, considered pairings and ingredients chosen for their flavour, not their fuss.</p></div>
+  <div class="filters reveal" role="group" aria-label="Filter menu">
+    <button class="filter active" data-filter="all">All dishes</button><button class="filter" data-filter="breakfast">Breakfast</button><button class="filter" data-filter="lunch">Lunch</button><button class="filter" data-filter="dinner">Dinner</button><button class="filter" data-filter="dessert">Desserts</button><button class="filter" data-filter="drinks">Drinks</button>
+  </div>
+  <div class="dishes" id="dishes">
+    <article class="dish reveal" data-category="breakfast"><div class="dish-img"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=85" alt="Avocado toast with fresh herbs"></div><div class="dish-top"><h3>Garden on Toast</h3><span class="price">$14</span></div><p>Sourdough, whipped avocado, garden herbs, lemon and toasted seeds.</p></article>
+    <article class="dish reveal" data-category="lunch"><div class="dish-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=85" alt="Fresh seasonal salad bowl"></div><div class="dish-top"><h3>Market Greens</h3><span class="price">$18</span></div><p>Seasonal leaves, stone fruit, toasted almonds and a bright herb dressing.</p></article>
+    <article class="dish reveal" data-category="dinner"><div class="dish-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled steak with vegetables"></div><div class="dish-top"><h3>Ember-Roasted Beef</h3><span class="price">$32</span></div><p>Slow-roasted beef, charred seasonal vegetables and rosemary jus.</p></article>
+    <article class="dish reveal" data-category="dinner"><div class="dish-img"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=85" alt="Elegant plated seafood dish"></div><div class="dish-top"><h3>Coastal Catch</h3><span class="price">$29</span></div><p>Line-caught fish, silky cauliflower purée and citrus brown butter.</p></article>
+    <article class="dish reveal" data-category="dessert"><div class="dish-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Creamy dessert with fresh berries"></div><div class="dish-top"><h3>Vanilla & Berry</h3><span class="price">$12</span></div><p>Vanilla bean panna cotta, macerated berries and crisp almond tuile.</p></article>
+    <article class="dish reveal" data-category="drinks"><div class="dish-img"><img src="https://images.unsplash.com/photo-1536935338788846bb9981813?auto=format&fit=crop&w=800&q=85" alt="Freshly prepared signature drink"></div><div class="dish-top"><h3>Golden Hour</h3><span class="price">$11</span></div><p>Yuzu, fresh ginger, botanical notes and a sparkling finish.</p></article>
+  </div>
+</section>
+
+<section class="chef" id="story">
+  <div class="chef-photo"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=85" alt="Chef preparing a dish in the restaurant kitchen"></div>
+  <div class="chef-copy reveal"><div class="eyebrow">A note from the chef</div><h2>Simple things,<br>done <em>beautifully.</em></h2><p>“I cook to bring people together. Every plate should feel generous, every flavour should have a reason to be there, and every guest should leave already thinking about their next visit.”</p><a href="#reservation" class="btn">Meet us at the table <span class="arrow">↗</span></a></div>
+</section>
+
+<section class="section experience">
+  <div class="section-head reveal"><div><div class="eyebrow">The SHERWALI feeling</div><h2>More than a meal.</h2></div><p>Thoughtful details make the moments around the table just as memorable as what's on it.</p></div>
+  <div class="experience-grid reveal">
+    <div class="experience-item"><div class="num">01</div><h3>Ingredients with a story</h3><p>We work with trusted growers and makers who share our respect for the land and its seasons.</p></div>
+    <div class="experience-item"><div class="num">02</div><h3>Made in our kitchen</h3><p>Our team prepares each dish with patience, curiosity and a deep love of good food.</p></div>
+    <div class="experience-item"><div class="num">03</div><h3>Room to feel at home</h3><p>Warm service, considered surroundings and an unhurried welcome, every time.</p></div>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="section-head reveal"><div><div class="eyebrow">A glimpse inside</div><h2>Gather around.</h2></div><p>A few scenes from our world. The best ones, of course, happen when you're here.</p></div>
+  <div class="gallery-grid reveal">
+    <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Candlelit fine dining table"><figcaption>An evening at SHERWALI</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Fresh colourful ingredients"><figcaption>Fresh from the market</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=85" alt="Restaurant interior details"><figcaption>Thoughtful details</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1400&q=85" alt="Beautifully plated seasonal food"><figcaption>Made to be savoured</figcaption></figure>
+  </div>
+</section>
+
+<section class="section reviews">
+  <div class="eyebrow">Kind words</div><div class="stars" aria-label="Five out of five stars">★★★★★</div>
+  <blockquote>“The kind of place that reminds you why sharing a meal is one of life's great pleasures.”</blockquote>
+  <div class="reviewer">— A guest at our table</div>
+</section>
+
+<section class="section reserve" id="reservation">
+  <div class="reserve-copy reveal"><div class="eyebrow">Your table is waiting</div><h2>Make an evening <em style="color:#d16b74">of it.</em></h2><p>Whether it's a quiet dinner for two or a reason to bring everyone together, we'd love to welcome you.</p><div class="reserve-details">Tuesday – Sunday &nbsp; 12:00 – 22:00<br>Monday &nbsp; Closed<br><br>For groups of 8 or more, please call us.</div></div>
+  <form class="reserve-form reveal" id="reservationForm">
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Full name" required></div>
+    <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+    <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000" required></div>
+    <div class="field"><label for="guests">Guests</label><select id="guests" name="guests" required><option value="">Select guests</option><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option><option>7 guests</option><option>8+ guests</option></select></div>
+    <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+    <div class="field"><label for="time">Preferred time</label><select id="time" name="time" required><option value="">Choose a time</option><option>12:00</option><option>13:00</option><option>14:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option></select></div>
+    <div class="field full"><label for="notes">A little note (optional)</label><textarea id="notes" name="notes" placeholder="Celebration, dietary needs or anything we should know…"></textarea></div>
+    <button class="btn" type="submit">Request a reservation <span class="arrow">↗</span></button>
+    <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+  </form>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="reveal"><div class="eyebrow">Come find us</div><h2>We'd love to<br>see you <em class="serif" style="color:var(--accent)">soon.</em></h2>
+    <div class="contact-list">
+      <div><h4>Find us</h4><p>12 Garden Lane<br>Your City, Your Country</p></div>
+      <div><h4>Say hello</h4><p><a href="tel:+15550123456">+1 (555) 012-3456</a><br><a href="mailto:hello@sherwali.example">hello@sherwali.example</a></p></div>
+      <div><h4>Opening hours</h4><p>Tue – Sun: 12pm – 10pm<br>Monday: Closed</p></div>
+      <div><h4>Follow along</h4><p><a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a><br><a href="https://facebook.com" target="_blank" rel="noopener">Facebook ↗</a></p></div>
+    </div>
+  </div>
+  <div class="map reveal"><iframe title="Map showing a sample restaurant location" loading="lazy" src="https://www.google.com/maps?q=New%20York%20City&output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-top"><div><a class="brand" href="#home">SHERWALI<small>THE ART OF DINING</small></a><p>Thoughtful food, warm company and moments worth remembering.</p></div><div class="footer-links"><a href="#about">About</a><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#gallery">Gallery</a><a href="#reservation">Reservations</a><a href="#contact">Contact</a></div></div>
+  <div class="footer-bottom"><span>© <span id="year"></span> SHERWALI RESTAURANT. ALL RIGHTS RESERVED.</span><div class="social"><a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a><a href="https://facebook.com" target="_blank" rel="noopener">Facebook ↗</a></div><span>MADE FOR GOOD MOMENTS.</span></div>
+</footer>
+<script>
+const toggle=document.getElementById('menuToggle'),nav=document.getElementById('navLinks');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');toggle.textContent=open?'×':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelector('.filter.active')?.classList.remove('active');btn.classList.add('active');const category=btn.dataset.filter;document.querySelectorAll('.dish').forEach(d=>{d.hidden=category!=='all'&&d.dataset.category!==category})}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('year').textContent=new Date().getFullYear();
+const dateInput=document.getElementById('date');const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
+document.getElementById('reservationForm').addEventListener('submit',e=>{e.preventDefault();const form=e.currentTarget;if(!form.reportValidity())return;const data=Object.fromEntries(new FormData(form).entries());const message=`Hello SHERWALI, I would like to request a table reservation.\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nGuests: ${data.guests}\nDate: ${data.date}\nTime: ${data.time}\nNotes: ${data.notes||'None'}`;document.getElementById('formMessage').textContent='Your request is ready. Choose your email or WhatsApp app to send it to the restaurant.';const mail=`mailto:hello@sherwali.example?subject=${encodeURIComponent('Table reservation request')}&body=${encodeURIComponent(message)}`;const whatsapp=`https://wa.me/15550123456?text=${encodeURIComponent(message)}`;const actions=document.createElement('div');actions.style.cssText='display:flex;gap:12px;flex-wrap:wrap;margin-top:12px';actions.innerHTML='<a class="btn" href="'+mail+'">Send by email ↗</a><a class="btn btn-outline" href="'+whatsapp+'" target="_blank" rel="noopener">Send by WhatsApp ↗</a>';const old=form.querySelector('.send-actions');if(old)old.remove();actions.className='send-actions';form.appendChild(actions)});
+</script>
+</body>
+</html>
