@@ -5,7 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="SHERWALI — thoughtful seasonal cooking, beautiful ingredients and memorable evenings. Reserve your table.">
 <meta name="theme-color" content="#171714">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#171714">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171714">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SHERWALI">
+<meta name="application-name" content="SHERWALI">
 <title>SHERWALI — A Taste Worth Remembering</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
@@ -141,6 +152,11 @@ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 document.getElementById('year').textContent=new Date().getFullYear();
 const dateInput=document.getElementById('date');const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
 document.getElementById('reservationForm').addEventListener('submit',e=>{e.preventDefault();const form=e.currentTarget;if(!form.reportValidity())return;const data=Object.fromEntries(new FormData(form).entries());const message=`Hello SHERWALI, I would like to request a table reservation.\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nGuests: ${data.guests}\nDate: ${data.date}\nTime: ${data.time}\nNotes: ${data.notes||'None'}`;document.getElementById('formMessage').textContent='Your request is ready. Choose your email or WhatsApp app to send it to the restaurant.';const mail=`mailto:hello@sherwali.example?subject=${encodeURIComponent('Table reservation request')}&body=${encodeURIComponent(message)}`;const whatsapp=`https://wa.me/15550123456?text=${encodeURIComponent(message)}`;const actions=document.createElement('div');actions.style.cssText='display:flex;gap:12px;flex-wrap:wrap;margin-top:12px';actions.innerHTML='<a class="btn" href="'+mail+'">Send by email ↗</a><a class="btn btn-outline" href="'+whatsapp+'" target="_blank" rel="noopener">Send by WhatsApp ↗</a>';const old=form.querySelector('.send-actions');if(old)old.remove();actions.className='send-actions';form.appendChild(actions)});
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
 </script>
 </body>
 </html>
